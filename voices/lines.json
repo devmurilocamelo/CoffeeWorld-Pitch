@@ -1,0 +1,8 @@
+[
+  {"id": "L1", "t": 3.0, "text": "Bem-vindo ao CoffeeWorld", "voice": "pt-BR-AntonioNeural"},
+  {"id": "L2", "t": 6.0, "text": "Selecionados com cuidado, dos melhores grãos do mundo", "voice": "pt-BR-AntonioNeural"},
+  {"id": "L3", "t": 10.0, "text": "Cada xícara, preparada com maestria artesanal", "voice": "pt-BR-AntonioNeural"},
+  {"id": "L4", "t": 14.0, "text": "Um cardápio que surpreende a cada visita", "voice": "pt-BR-AntonioNeural"},
+  {"id": "L5", "t": 22.0, "text": "Tecnologia e tradição, na palma da sua mão", "voice": "pt-BR-AntonioNeural"},
+  {"id": "L6", "t": 34.0, "text": "Feito aqui. Apreciado pelo mundo inteiro.", "voice": "pt-BR-AntonioNeural"}
+]
